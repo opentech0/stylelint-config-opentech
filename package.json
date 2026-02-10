@@ -1,0 +1,17 @@
+{
+  "name": "@opentech0/stylelint-config-opentech",
+  "version": "2.3.3",
+  "author": "Open Tech <opentech.dev0@gmail.com>",
+  "main": "index.js",
+  "files": [
+    "index.js"
+  ],
+  "peerDependencies": {
+    "stylelint": "14.0.0"
+  },
+  "dependencies": {
+    "stylelint-config-recommended-scss": "^6.0.0",
+    "stylelint-order": "^5.0.0",
+    "stylelint-selector-bem-pattern": "^2.1.1"
+  }
+}

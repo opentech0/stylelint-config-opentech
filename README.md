@@ -1,7 +1,7 @@
 # Installation
 
 ```bash
-yarn add @antipodes-medical/stylelint-config-antipodes -D
+yarn add @opentech0/stylelint-config-opentech -D
 ```
 
 # Usage
@@ -9,7 +9,7 @@ yarn add @antipodes-medical/stylelint-config-antipodes -D
 `.stylelintrc.json`
 ```json
 {
-  "extends": "@antipodes-medical/stylelint-config-antipodes"
+  "extends": "@opentech0/stylelint-config-opentech"
 }
 ```
 
@@ -31,7 +31,7 @@ For example, to turn off the `scss/at-if-no-null` rule:
 
 ```json
 {
-  "extends": "@antipodes-medical/stylelint-config-antipodes",
+  "extends": "@opentech0/stylelint-config-opentech",
   "rules": {
     "scss/at-if-no-null": null
   }
